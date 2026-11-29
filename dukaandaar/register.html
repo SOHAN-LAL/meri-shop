@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Dukaandaar</title>
+</head>
+<body>
+    <p>merishop</p>
+    <a href="../index.html">Back to Home</a>
+    <h1>Register - Dukaandaar</h1>
+
+    <form>
+        <div>
+            <label for="dukaandaar-name">Dukaandaar ka naam</label>
+            <input type="text" id="dukaandaar-name" name="maalik" required>
+        </div>
+        <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+        </div>
+        <div>
+                <label for="shop-name">Dukaan ka naam</label>
+                <input type="text" id="shop-name" name="dukaan_ka_naam" required>
+        </div> 
+        <div>
+                <label for="shop-address">Dukaan ka address</label>
+                <textarea id="shop-address" name="dukaan_ka_address" rows="3" required></textarea>
+        </div>
+        <fieldset>
+                <legend>Aapki dukaan mein kya milta hai?</legend>
+
+                <input type="checkbox" id="kirana" name="category" value="kirana">
+                <label for="kirana">Kirana</label>
+
+                <input type="checkbox" id="dairy" name="category" value="dairy">
+                <label for="dairy">Dairy</label>
+
+                <input type="checkbox" id="medical" name="category" value="medical">
+                <label for="medical">Medical</label>
+
+                <input type="checkbox" id="sabzi" name="category" value="sabzi">
+                <label for="sabzi">Sabzi</label>
+
+                <input type="checkbox" id="bakery" name="category" value="bakery">
+                <label for="bakery">Bakery</label>
+        </fieldset>
+        <button type="submit">Request Bhejo</button>
+    </form>
+    <div>
+        <a href="login.html">Already have an account? Login</a>
+    </div>
+</body>
+</html>
