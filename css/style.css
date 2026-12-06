@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: #1a1a17;
+}
+
+main {
+    padding: 0 20px;
+}
+
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: white;
+    min-height: 100vh;
+}
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    border-bottom: 1px solid #ecebe5;
+}
+.top-bar a{
+    text-decoration:none;
+    color:#1f6b45;
+    font-weight: bold;
+}
+
+.logo {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+.categories {
+    display: flex;
+    gap: 8px;
+    padding: 12px 0;
+    overflow-x: auto;
+}
+
+.categories button {
+    padding: 8px 16px;
+    border: 1px solid #dad7d0;
+    border-radius: 999px;
+    background-color: white;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.shop-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.shop-list a {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0eeea;
+    text-decoration: none;
+    color: inherit;
+}
+
+.shop-list h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.shop-list p {
+    margin: 2px 0 0;
+    font-size: 14px;
+    color: #5e5b55;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.status.khuli {
+    color: #1f6b45;
+}
+
+.status.band {
+    color: #6b6862;
+}
