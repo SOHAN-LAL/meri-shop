@@ -208,31 +208,31 @@ main h1 {
     font-weight: bold;
 }
 
-.cart-table {
+.data-table {
     width: 100%;
     border-collapse: collapse;
     margin: 16px 0;
 }
 
-.cart-table th,
-.cart-table td {
+.data-table th,
+.data-table td {
     padding: 10px 6px;
     text-align: left;
     border-bottom: 1px solid #ecebe5;
 }
 
-.cart-table th {
+.data-table th {
     font-size: 13px;
     color: #5e5b55;
 }
 
-.cart-table tfoot td {
+.data-table tfoot td {
     font-weight: bold;
     font-size: 18px;
     border-bottom: none;
 }
 
-.cart-table input {
+.data-table input {
     width: 56px;
     padding: 6px;
 }
@@ -268,12 +268,14 @@ main h1 {
     border: 0;
 }
 
-.cart-table button {
+.data-table button {
     border: none;
     background: none;
     color: #b42318;
     font-size: 14px;
     cursor: pointer;
+    padding: 0;
+    margin-right: 12px;
 }
 
 .form-links {
@@ -303,4 +305,11 @@ main h1 {
     align-items: center;
     gap: 8px;
     cursor: pointer;
+}
+.top-links {
+    display: flex;
+    gap: 16px;
+}
+.data-table button.edit {
+    color: #1f6b45;
 }
