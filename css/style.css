@@ -236,7 +236,7 @@ main h1 {
     padding: 6px;
 }
 
-.order-form button {
+.form button {
     width: 100%;
     margin-top: 8px;
     padding: 14px;
@@ -249,7 +249,7 @@ main h1 {
     cursor: pointer;
 }
 
-.order-form fieldset {
+.form fieldset {
     border: 1.5px solid #dad7d0;
     border-radius: 12px;
     margin: 0 0 14px;
@@ -274,3 +274,18 @@ main h1 {
     font-size: 14px;
     cursor: pointer;
 }
+
+.form-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.form-links a {
+    color: #1f6b45;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form { margin-top: 20px; }
