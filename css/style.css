@@ -85,3 +85,36 @@ main {
 .status.band {
     color: #6b6862;
 }
+
+.search label {
+    display: block;
+    font-size: 14px;
+    color: #5e5b55;
+    margin-bottom: 6px;
+}
+
+.search input {
+    width: 100%;
+    box-sizing: border-box;
+    height: 48px;
+    padding: 0 14px;
+    border: 1.5px solid #dad7d0;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: #fafaf8;
+}
+
+.categories button.active {
+    background-color: #1a1a17;
+    color: white;
+    border-color: #1a1a17;
+}
+
+main h1 {
+    font-size: 30px;
+    margin: 4px 0;
+}
+
+.shop-list a:hover {
+    background-color: #fafaf8;
+}
