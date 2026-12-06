@@ -234,8 +234,9 @@ main h1 {
     margin: 16px 0;
 }
 
-.table-wrap th,
-.table-wrap td {
+
+.wide .table-wrap th,
+.wide .table-wrap td {
     white-space: nowrap;
 }
 
@@ -354,4 +355,10 @@ main h1 {
 .status.pending { color: #b45309; }
 .status.approved { color: #1f6b45; }
 .status.rejected { color: #b42318; }
+
+.sub {
+    display: block;
+    font-size: 12px;
+    color: #5e5b55;
+}
 
