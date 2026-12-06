@@ -1,94 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aapka Cart - merishop</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <p>merishop</p>
-    <a href="shop.html?id=sharma-store">Sharma General Store</a>
-     
-    <h1>Aapka Cart</h1>
-    <p>Sharma General Store se</p>
+    <div class="container">
+        <header class="top-bar">
+            <p class="logo">merishop</p>
+            <a href="shop.html?id=sharma-store">← Sharma General Store</a>
+        </header>
+        <main>
+            <div class="shop-info">
+                <h1>Aapka Cart</h1>
+                <p>Sharma General Store se</p>
+            </div>
 
-     
-    <table>
-        <thead>
-            <tr>
-                <th>Saaman</th>
-                <th>Daam</th>
-                <th>Kitna</th>
-                <th>Rakam</th>
-                <th></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Atta (5 kg)</td>
-                <td>₹250</td>
-                <td>
-                    <label for="qty-atta">Kitna</label>
-                    <input type="number" id="qty-atta" name="atta" min="1" value="2">
-                </td>
-                <td>₹500</td>
-                <td><button type="button">Hatao</button></td>
-            </tr>
-            <tr>
-                <td>Doodh (1 Ltr)</td>
-                <td>₹80</td>
-                <td>
-                    <label for="qty-doodh">Kitna</label>
-                    <input type="number" id="qty-doodh" name="doodh" min="1" value="3">
-                </td>
-                <td>₹240</td>
-                <td><button type="button">Hatao</button></td>
-            </tr>
-            <tr>
-                <td>Notebook (1 piece)</td>
-                <td>₹30</td>
-                <td>
-                    <label for="qty-notebook">Kitna</label>
-                    <input type="number" id="qty-notebook" name="notebook" min="1" value="1">
-                </td>
-                <td>₹30</td>
-                <td><button type="button">Hatao</button></td>
-            </tr>
-        </tbody>
-        <tfoot>
-            <tr>
-                <td colspan="3">Kul rakam</td>
-                <td>₹770</td>
-                <td></td>
-            </tr>
-        </tfoot>
-    </table>
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Saaman</th>
+                        <th>Daam</th>
+                        <th>Kitna</th>
+                        <th>Rakam</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Atta (5 kg)</td>
+                        <td>₹250</td>
+                        <td>
+                            <label for="qty-atta" class="sr-only">Kitna</label>
+                            <input type="number" id="qty-atta" name="atta" min="1" value="2">
+                        </td>
+                        <td>₹500</td>
+                        <td><button type="button">Hatao</button></td>
+                    </tr>
+                    <tr>
+                        <td>Doodh (1 Ltr)</td>
+                        <td>₹80</td>
+                        <td>
+                            <label for="qty-doodh" class="sr-only">Kitna</label>
+                            <input type="number" id="qty-doodh" name="doodh" min="1" value="3">
+                        </td>
+                        <td>₹240</td>
+                        <td><button type="button">Hatao</button></td>
+                    </tr>
+                    <tr>
+                        <td>Notebook (1 piece)</td>
+                        <td>₹30</td>
+                        <td>
+                            <label for="qty-notebook" class="sr-only">Kitna</label>
+                            <input type="number" id="qty-notebook" name="notebook" min="1" value="1">
+                        </td>
+                        <td>₹30</td>
+                        <td><button type="button">Hatao</button></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Kul rakam</td>
+                        <td>₹770</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
 
-    
-    <h2>Order ki jaankari</h2>
-    <form>
-        <div>
-            <label for="naam">Aapka naam</label>
-            <input type="text" id="naam" name="naam" required>
-        </div>
-        <div>
-            <label for="mobile">Mobile number</label>
-            <input type="tel" id="mobile" name="mobile" maxlength="10" required>
-        </div>
-        <fieldset>
-            <legend>Saaman kaise chahiye?</legend>
 
-            <input type="radio" id="delivery" name="tareeka" value="delivery" checked>
-            <label for="delivery">Ghar pe delivery</label>
+            <h2>Order ki Jaankari</h2>
 
-            <input type="radio" id="pickup" name="tareeka" value="pickup">
-            <label for="pickup">Dukaan se khud le lunga</label>
-        </fieldset>
-        <div>
-            <label for="pata">Ghar ka pata (delivery ke liye)</label>
-            <textarea id="pata" name="pata" rows="3"></textarea>
-        </div>
-        <button type="submit">Order bhejo</button>
-    </form>
+            <form class="order-form">
+                <div class="field">
+                    <label for="naam">Aapka naam</label>
+                    <input type="text" id="naam" name="naam" required>
+                </div>
+                <div class="field">
+                    <label for="mobile">Mobile number</label>
+                    <input type="tel" id="mobile" name="mobile" maxlength="10" required>
+                </div>
+                <fieldset>
+                    <legend>Saaman kaise chahiye?</legend>
+
+                    <input type="radio" id="delivery" name="tareeka" value="delivery" checked>
+                    <label for="delivery">Ghar pe delivery</label>
+
+                    <input type="radio" id="pickup" name="tareeka" value="pickup">
+                    <label for="pickup">Dukaan se khud le lunga</label>
+                </fieldset>
+                <div class="field">
+                    <label for="pata">Ghar ka pata (delivery ke liye)</label>
+                    <textarea id="pata" name="pata" rows="3"></textarea>
+                </div>
+                <button type="submit">Order bhejo</button>
+            </form>
+        </main>
+    </div>
 </body>
+
 </html>
