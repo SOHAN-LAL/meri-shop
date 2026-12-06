@@ -1,103 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dukaan Requests - Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-    <p>merishop Admin</p>
-    <a href="../index.html">Back to Home</a>
-    <h1>Dukaan Requests</h1>
-    <div>
-        <button>Pending (3)</button>
-        <button>Approved (1)</button>
-        <button>Rejected (1)</button>
+    <div class="container wide">
+        <header class="top-bar">
+            <p class="logo">merishop</p>
+            <a href="../index.html">← Saari dukaanein</a>
+        </header>
+        <main>
+            <h1>Dukaan Requests</h1>
+            <div class="categories">
+                <button type="button" class="active">Pending (3)</button>
+                <button type="button">Approved (1)</button>
+                <button type="button">Rejected (1)</button>
+            </div>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Dukaandaar ka naam</th>
+                            <th>Mobile number</th>
+                            <th>Email</th>
+                            <th>Dukaan ka naam</th>
+                            <th>Dukaan ka address</th>
+                            <th>Categories</th>
+                            <th>Status</th>
+                            <th>Request Ki Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="requests-table-body">
+                        <tr>
+                            <td>Mohan</td>
+                            <td>7534567890</td>
+                            <td>mohan@example.com</td>
+                            <td>Mohan Dairy</td>
+                            <td>Near Police Station</td>
+                            <td>Dairy</td>
+                            <td class="status pending">Pending</td>
+                            <td>2026-10-29</td>
+                            <td>
+                                <button type="button" class="positive">Approve</button>
+                                <button type="button">Reject</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Shyam</td>
+                            <td>9987654321</td>
+                            <td>shyam@example.com</td>
+                            <td>Shyam Medical Store</td>
+                            <td>Talab k pass</td>
+                            <td>Medical</td>
+                            <td class="status pending">Pending</td>
+                            <td>2026-11-20</td>
+                            <td>
+                                <button type="button" class="positive">Approve</button>
+                                <button type="button">Reject</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Radha</td>
+                            <td>8551234567</td>
+                            <td>radha@example.com</td>
+                            <td>Radha General Store</td>
+                            <td>Near Mata Mandir</td>
+                            <td>Kirana, Dairy</td>
+                            <td class="status pending">Pending</td>
+                            <td>2026-11-22</td>
+                            <td>
+                                <button type="button" class="positive">Approve</button>
+                                <button type="button">Reject</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Krishan</td>
+                            <td>9951234567</td>
+                            <td>kirshan@example.com</td>
+                            <td>Apna Dairy Store</td>
+                            <td>Near Shubhash Chowk</td>
+                            <td>Dairy</td>
+                            <td class="status approved">Approved</td>
+                            <td>2026-11-28</td>
+                            <td>
+                                <button type="button">Band karo</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Jaggu</td>
+                            <td>9351234867</td>
+                            <td>jaggu@example.com</td>
+                            <td>Jaggu Stationery</td>
+                            <td>Opp Bus Adda</td>
+                            <td>Stationery</td>
+                            <td class="status rejected">Rejected</td>
+                            <td>2026-11-30</td>
+                            <td>
+                                <button type="button" class="neutral">Dobara Dekho</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
     </div>
-    <table>
-        <thead>
-            <tr>
-                <th>Dukaandaar ka naam</th>
-                <th>Mobile number</th>
-                <th>Email</th>
-                <th>Dukaan ka naam</th>
-                <th>Dukaan ka address</th>
-                <th>Categories</th>
-                <th>Status</th>
-                <th>Request Ki Date</th>
-                <th>Actions</th>
-            </tr>
-        </thead>
-        <tbody id="requests-table-body">
-             <tr>
-                <td>Mohan</td>
-                <td>7534567890</td>
-                <td>mohan@example.com</td>
-                <td>Mohan Dairy</td>
-                <td>Near Police Station</td>
-                <td>Dairy</td>
-                <td>Pending</td>
-                <td>2026-10-29</td>
-                <td>
-                    <button>Approve</button>
-                    <button>Reject</button>
-                </td>
-            </tr>
-            <tr>
-                <td>Shyam</td>
-                <td>9987654321</td>
-                <td>shyam@example.com</td>
-                <td>Shyam Medical Store</td>
-                <td>Talab k pass</td>
-                <td>Medical</td>
-                <td>Pending</td>
-                <td>2026-11-20</td>
-                <td>
-                    <button>Approve</button>
-                    <button>Reject</button>
-                </td>
-            </tr>
-            <tr>
-                <td>Radha</td>
-                <td>8551234567</td>
-                <td>radha@example.com</td>
-                <td>Radha General Store</td>
-                <td>Near Mata Mandir</td>
-                <td>Kirana, Dairy</td>
-                <td>Pending</td>
-                <td>2026-11-22</td>
-                <td>
-                    <button>Approve</button>
-                    <button>Reject</button>
-                </td>
-            </tr>
-            <tr>
-                <td>Krishan</td>
-                <td>9951234567</td>
-                <td>kirshan@example.com</td>
-                <td>Apna Dairy Store</td>
-                <td>Near Shubhash Chowk</td>
-                <td>Dairy</td>
-                <td>Approved</td>
-                <td>2026-11-28</td>
-                <td>
-                    <button>Band karo</button>
-                </td>
-            </tr>
-            <tr>
-                <td>Jaggu</td>
-                <td>9351234867</td>
-                <td>jaggu@example.com</td>
-                <td>Jaggu Stationery</td>
-                <td>Opp Bus Adda</td>
-                <td>Stationery</td>
-                <td>Rejected</td>
-                <td>2026-11-30</td>
-                <td>
-                    <button>Dobara Dekho</button>
-                </td>
-            </tr>
-        </tbody>
-    </table>    
 </body>
+
 </html>
