@@ -1,8 +1,9 @@
 
-let cart = JSON.parse(localStorage.getItem("cart"));
 
-// Pehli baar (almaari khaali) to demo saaman
-if (cart === null) {
+const CART_KEY = "merishop-cart";
+let cart = JSON.parse(localStorage.getItem(CART_KEY)) || [];
+
+if (!Array.isArray(cart)) {
     cart = [];
 }
 
@@ -84,8 +85,10 @@ function hatao(id) {
 }
 
 
-dikhao();
+
 
 function save() {
-    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
 }
+
+dikhao();

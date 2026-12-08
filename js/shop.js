@@ -1,4 +1,13 @@
-// 1. Nakli DB: dukaan ke products
+const CART_KEY = "merishop-cart";
+
+function cartLo() {
+    let cart = JSON.parse(localStorage.getItem(CART_KEY)) || [];
+    if (!Array.isArray(cart)) {
+        cart = [];
+    }
+    return cart;
+}
+
 let products = [
     { id: "atta", naam: "Atta (5 kg)", daam: 250, stock: 5 },
     { id: "daal", naam: "Daal (5 kg)", daam: 250, stock: 15 },
@@ -8,7 +17,7 @@ let products = [
     { id: "dahi", naam: "Dahi (500 g)", daam: 35, stock: 9 }
 ];
 
-// 2. Stock ke hisaab se line
+
 function stockLine(p) {
     if (p.stock === 0) {
         return `<p class="stock">Stock khatam</p>`;
@@ -19,7 +28,7 @@ function stockLine(p) {
     return `<p class="stock">Stock mein hai</p>`;
 }
 
-// 3. Products dikhao
+
 function dikhao() {
     let cards = "";
 
@@ -42,9 +51,9 @@ function dikhao() {
 }
 
 
-// 4. Cart mein daalo
+
 function cartMeinDaalo(id) {
-    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cart = cartLo();
 
     let product = products.find(function (p) {
         return p.id === id;
@@ -56,24 +65,24 @@ function cartMeinDaalo(id) {
 
     if (pehleSe) {
         pehleSe.stock = product.stock;
-        if (pehleSe.kitna<product.stock){
+        if (pehleSe.kitna < product.stock) {
             pehleSe.kitna = pehleSe.kitna + 1;
         } else {
             alert("Sirf " + product.stock + " hi bache hain!");
             return;
         }
-        
+
     } else {
         cart.push({ id: product.id, naam: product.naam, daam: product.daam, kitna: 1, stock: product.stock });
     }
 
-    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
     cartGinti();
 }
 
-// 5. Cart button pe ginti
+
 function cartGinti() {
-    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cart = cartLo();
     let ginti = 0;
     for (let item of cart) {
         ginti = ginti + item.kitna;
