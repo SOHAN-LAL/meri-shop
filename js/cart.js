@@ -10,15 +10,32 @@ if (!Array.isArray(cart)) {
 
 function dikhao() {
     let orderSection = document.getElementById("order-section");
+    let cartDukaan = document.getElementById("cart-dukaan");
+    let back = document.getElementById("back-link");
+
     if (cart.length === 0) {
         document.getElementById("cart-body").innerHTML = `
         <tr>
-            <td colspan="4">Cart khaali hai. <a href="shop.html?id=sharma-store">Saaman chuno</a></td>
+            <td colspan="4">Cart khaali hai. <a href="index.html">Dukaan chuno</a></td>
         </tr>`;
         document.getElementById("total").textContent = "₹0";
         orderSection.style.display = "none";
+
+        cartDukaan.textContent = "";
+        back.textContent = "← Saari dukaanein";
+        back.href = "index.html";        
         return;
     }
+     
+    let shop = shops.find(function (s) {
+        return s.id === cart[0].shopId;
+    });
+
+    if (shop) {
+        cartDukaan.textContent = shop.naam + " se";
+        back.textContent = "← " + shop.naam;
+        back.href = "shop.html?id=" + shop.id;
+    }    
     let rows = "";
     let total = 0;
     orderSection.style.display = "block";

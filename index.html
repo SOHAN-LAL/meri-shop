@@ -21,90 +21,35 @@
 
         <main>
 
-        <!-- 2. Shehar aur heading -->
-        <p>Shehar: Delhi</p>
+            <!-- 2. Shehar aur heading -->
+            <p>Shehar: Delhi</p>
 
-        <h1>Apne Shehar ki Dukaanein</h1>
-        <p>8 dukaanein online, 6 abhi khuli hain</p>
-        <!-- 3. Search -->
-        <div class="field">
-            <label for="search">Dukaan dhoondho</label>
-            <input type="search" id="search" placeholder="Dukaan ya saaman dhoondho">
-        </div>
-        <!-- 4. Categories -->
+            <h1>Apne Shehar ki Dukaanein</h1>
 
-        <div class="categories">
-            <button class="active">Sab</button>
-            <button>Kirana</button>
-            <button>Dairy</button>
-            <button>Medical</button>
-            <button>Sabzi</button>
-            <button>Bakery</button>
-        </div>
+            <p id="ginti"></p>
+            <div class="field">
+                <label for="search">Dukaan dhoondho</label>
+                <input type="search" id="search" placeholder="Dukaan ya saaman dhoondho" oninput="khojo(this.value)">
+            </div>
 
 
-        <!-- 5. Dukaanon ki list -->
-        <h2>Saari dukaanein</h2>
-        <ul class="shop-list">
-            <li>
-                <a href="shop.html?id=sharma-store">
-                    <h3>Sharma General Store</h3>
-                    <p>Kirana, Dairy +1 - Main Bazaar</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=gupta-dairy">
-                    <h3>Gupta Dairy</h3>
-                    <p>Dairy, Mithai - Sector 6</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=jain-medical-hall">
-                    <h3>Jain Medical Hall</h3>
-                    <p>Medical - Railway Road</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=kumar-sabzi-bhandar">
-                    <h3>Kumar Sabzi Bhandar</h3>
-                    <p>Sabzi, Phal - Sabzi Mandi</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=bansal-bakery">
-                    <h3>Bansal Bakery</h3>
-                    <p>Bakery, Mithai - Line Paar</p>
-                    <p class="status band">Band</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=singh-hardware">
-                    <h3>Singh Hardware</h3>
-                    <p>Hardware - Jhajjar Road</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=ravi-stationery">
-                    <h3>Ravi Stationery</h3>
-                    <p>Stationery, Gifts - Purana Bus Adda</p>
-                    <p class="status band">Band</p>
-                </a>
-            </li>
-            <li>
-                <a href="shop.html?id=aggarwal-sweets">
-                    <h3>Aggarwal Sweets</h3>
-                    <p>Mithai, Bakery +1 - Main Bazaar</p>
-                    <p class="status khuli">Khuli</p>
-                </a>
-            </li>
-        </ul>
+
+            <div class="categories">
+                <button type="button" class="active" onclick="categoryChuno('Sab', this)">Sab</button>
+                <button type="button" onclick="categoryChuno('Kirana', this)">Kirana</button>
+                <button type="button" onclick="categoryChuno('Dairy', this)">Dairy</button>
+                <button type="button" onclick="categoryChuno('Medical', this)">Medical</button>
+                <button type="button" onclick="categoryChuno('Sabzi', this)">Sabzi</button>
+                <button type="button" onclick="categoryChuno('Bakery', this)">Bakery</button>
+            </div>
+
+            <h2>Saari dukaanein</h2>
+            <ul class="shop-list" id="shop-list"></ul>
+
     </div>
     </main>
+    <script src="js/data.js"></script>
+    <script src="js/home.js"></script>
 </body>
 
 </html>
