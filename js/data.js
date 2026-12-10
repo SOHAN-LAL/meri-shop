@@ -27,3 +27,7 @@ let products = [
     { id: "jain-dettol", shopId: "jain-medical-hall", naam: "Dettol (250 ml)", daam: 120, stock: 12 }
 ];
 
+let users = [
+    { email: "sharma@merishop.in", password: "sharma123", role: "dukaandaar", naam: "Sharma ji", shopId: "sharma-store" },
+    { email: "admin@merishop.in", password: "admin123", role: "admin", naam: "Sohan" }
+];

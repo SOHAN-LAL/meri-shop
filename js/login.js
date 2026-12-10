@@ -27,5 +27,26 @@ function login(event) {
 
     error.textContent = "";
     // Part 2: yahan asli check hoga
-    alert("Sab sahi, " + email + "! Agle step mein yahan login hoga.");
+    // alert("Sab sahi, " + email + "! Agle step mein yahan login hoga.");
+    let user = users.find(function (u) {
+        return u.email === email && u.password === password;
+    });
+
+    if (!user) {
+        error.textContent = "Email ya password galat hai.";
+        return;
+    }
+
+    // Password almaari mein NAHI rakhte, sirf zaroori jaankari
+    localStorage.setItem(USER_KEY, JSON.stringify({
+        naam: user.naam,
+        role: user.role,
+        shopId: user.shopId
+    }));
+
+    if (user.role === "admin") {
+        window.location.href = "admin/requests.html";
+    } else {
+        window.location.href = "dukaandaar/dashboard.html";
+    }    
 }

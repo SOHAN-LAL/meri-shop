@@ -1,0 +1,1 @@
+pehra("admin", "../login.html");
