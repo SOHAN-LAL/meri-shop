@@ -380,3 +380,31 @@ main h1 {
     color: #1a1a17;
     font-size: 18px;
 }
+
+.form .password-wrap {
+    position: relative;
+}
+
+.form .password-wrap input {
+    padding-right: 90px;
+}
+
+.form .password-wrap button {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    margin: 0;
+    padding: 0;
+    background: none;
+    color: #1f6b45;
+    font-size: 14px;
+}
+
+.form-error {
+    color: #b42318;
+    font-size: 14px;
+    min-height: 20px;
+    margin: 4px 0 0;
+}

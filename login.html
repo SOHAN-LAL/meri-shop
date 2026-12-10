@@ -9,6 +9,7 @@
     <meta name="color-scheme" content="light">
 </head>
 
+
 <body>
     <div class="container">
         <header class="top-bar">
@@ -17,26 +18,34 @@
         </header>
         <main>
             <div class="shop-info">
-            <h1>Login</h1>
-            <p>Apne account mein login karo</p>
+                <h1>Login</h1>
+                <p>Apne account mein login karo</p>
             </div>
-            <form class="form">
+
+            <form class="form" id="login-form" onsubmit="login(event)">
                 <div class="field">
                     <label for="email">Email</label>
-                    <input type="email" id="email" required>
+                    <input type="email" id="email" name="email" required>
                 </div>
                 <div class="field">
                     <label for="password">Password</label>
-                    <input type="password" id="password" required>
+                    <div class="password-wrap">
+                        <input type="password" id="password" name="password" required>
+                        <button type="button" id="pw-btn" onclick="passwordDikhao()">Dikhao</button>
+                    </div>
                 </div>
+                <p class="form-error" id="form-error"></p>
                 <button type="submit">Login</button>
             </form>
+
+
             <div class="form-links">
                 <a href="forgot-password.html">Password bhool gaye?</a>
                 <a href="dukaandaar/register.html">Nayi dukaan? Register karo</a>
             </div>
     </div>
     </main>
+    <script src="js/login.js"></script>
 </body>
 
 </html>
